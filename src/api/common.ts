@@ -4,6 +4,7 @@ import { google } from '../llm/google'
 import { deepseek } from '../llm/deepseek'
 import { moonshot } from '../llm/moonshot'
 import { lingyiwanwu } from '../llm/lingyiwanwu'
+import { greenpt } from '../llm/greenpt'
 import { groq } from '../llm/groq'
 import { auzreOpenAI } from '../llm/azure'
 import { cohere } from '../llm/cohere'
@@ -23,6 +24,7 @@ export function getModels(env: Record<string, string>) {
     deepseek(env),
     moonshot(env),
     lingyiwanwu(env),
+    greenpt(env),
     groq(env),
     auzreOpenAI(env),
     cohere(env),

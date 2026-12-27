@@ -11,6 +11,7 @@
 - [x] Google Vertex Anthropic
 - [x] Google Gemini
 - [x] DeepSeek
+- [x] GreenPT
 - [x] Groq
 - [x] Moonshot
 - [x] 零一万物
@@ -51,6 +52,9 @@
   - `MOONSHOT_API_KEY`: Moonshot API Key
 - 零一万物: 支持零一万物模型，例如 `yi-large`
   - `LINGYIWANWU_API_KEY`: 零一万物 API Key
+- GreenPT（欧盟）：默认支持 `greenpt/glm-5.3-flash` 和 `greenpt/deepseek-v4.1-flash-1214`。
+  - `GREENPT_API_KEY`：GreenPT API 密钥
+  - `GREENPT_MODELS`：可选，用英文逗号分隔的[聊天模型 ID](https://docs.greenpt.ai/model-cards)，无需添加 `greenpt/` 前缀。设置后会覆盖默认列表。
 - Groq: 支持 Groq 模型，例如 `llama3-8b-8192`
   - `GROQ_API_KEY`: Groq API Key
 - Cerebras: 支持 Cerebras 模型，例如 `llama-3.1-8b`

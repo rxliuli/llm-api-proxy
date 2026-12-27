@@ -15,6 +15,7 @@ Supported models
 - [x] Google Vertex Anthropic
 - [x] Google Gemini
 - [x] DeepSeek
+- [x] GreenPT
 - [x] Groq
 - [x] Cerebras
 - [x] Azure OpenAI
@@ -48,6 +49,9 @@ Environment variables
   - `GOOGLE_GEN_AI_API_KEY`: Google Gemini API Key
 - DeepSeek: Supports DeepSeek models, e.g. `deepseek-chat`
   - `DEEPSEEK_API_KEY`: DeepSeek API Key
+- GreenPT (EU): Use `greenpt/glm-5.3-flash` or `greenpt/deepseek-v4.1-flash-1214` by default.
+  - `GREENPT_API_KEY`: GreenPT API key
+  - `GREENPT_MODELS`: Optional comma-separated [chat model IDs](https://docs.greenpt.ai/model-cards) without the `greenpt/` prefix. Overrides the defaults.
 - Groq: Supports Groq models, e.g. `llama3-8b-8192`
   - `GROQ_API_KEY`: Groq API Key
 - Cerebras: Supports Cerebras models, e.g. `llama-3.1-8b`
